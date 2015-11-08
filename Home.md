@@ -1,0 +1,1 @@
+Just an idea for some hash functions, as long as we document I think it's okay to use: http://www.cse.yorku.ca/~oz/hash.html
